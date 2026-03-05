@@ -1,0 +1,39 @@
+# Telegram Calendar Bot Dependencies
+# This file contains only the dependencies needed for the Telegram bot
+# No WhatsApp dependencies are included here
+
+# Core Python packages
+python-dotenv==1.0.0
+cryptography==41.0.7
+aiofiles==23.2.1
+
+# Telegram Bot
+python-telegram-bot==20.7
+
+# Google AI and APIs
+google-generativeai
+google-api-python-client==2.108.0
+google-auth==2.23.4
+google-auth-oauthlib==1.1.0
+google-auth-httplib2==0.1.1
+
+# Database
+firebase-admin==6.5.0
+google-cloud-firestore==2.15.0
+
+# Image processing
+pillow
+
+# Scheduling
+apscheduler==3.10.4
+
+# HTTP client
+httpx>=0.25.2
+
+# OAuth callback server
+fastapi==0.104.1
+uvicorn==0.24.0
+
+# Additional utilities
+requests==2.31.0
+jinja2==3.1.2
